@@ -24,9 +24,13 @@ h1 {
     color: purple;
 }
 
-h2,h3 {
+h3 {
     color: deeppink;
 }
+h4 {
+    color: black;
+}
+
 
 p {
     color: black;
